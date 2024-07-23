@@ -1,5 +1,5 @@
 **要件定義**
-# ビジネス要件
+# プロジェクト概要
 ## プロジェクトの目的
 チーム一丸で、多機能なポンゲームプラットフォームを開発する。  
 ユーザーがオンラインで対戦し、トーナメントスコアをブロックチェーンに保存することでセキュアかつ透明なゲーム体験を提供する。  
@@ -7,6 +7,11 @@
 ## 概要
 ユーザー管理、認証、リモートプレイヤー、トーナメント管理、ログ管理などの機能を含む、Web技術を用いた包括的なゲームプラットフォームの構築。  
 
+# ビジネス要件
+## 背景
+This project is about doing something you’ve never done before.　　
+Remind yourself the beginning of your journey in computer science. 　　
+Look at you now. Time to shine!　　
 ## 範囲
 新しいプラットフォームの開発とデプロイメント。  
   
