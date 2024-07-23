@@ -9,9 +9,9 @@
 
 # ビジネス要件
 ## 背景
-This project is about doing something you’ve never done before.　　
-Remind yourself the beginning of your journey in computer science.　　
-Look at you now. Time to shine!　　
+This project is about doing something you’ve never done before.  
+Remind yourself the beginning of your journey in computer science.  
+Look at you now. **Time to shine!**　　
 ## 範囲
 新しいプラットフォームの開発とデプロイメント。  
   
@@ -20,8 +20,14 @@ Look at you now. Time to shine!　　
 * ゲームゲスト  
 * システム管理者  
 ## ユーザーストーリー
-* ゲームゲストは、ゲームの方式を選択し、ポンゲームで遊ぶことができる。  
-* システム管理者は、効果的な監視、トラブルシューティングが可能で、システム運用パフォーマンスに関する洞察を得ることができる。  
+### ゲームゲスト
+* 新しいアカウントを作成し、ログインできる。  
+* 他のプレイヤーとオンラインでポンゲームをプレイできる。  
+* トーナメントに参加し、そのスコアがブロックチェーンに保存される。  
+* 自分のゲーム履歴や成績を確認できる。  
+### システム管理者
+* 効果的な監視、トラブルシューティングができる。  
+* システム運用パフォーマンスに関する洞察を得ることができる。  
   
 # 機能要件
 ## コース検索機能
