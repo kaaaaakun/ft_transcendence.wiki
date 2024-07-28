@@ -1,4 +1,3 @@
-これは<span style="color: red; ">赤文字</span>です
 **要件定義**
 # プロジェクト概要
 ## プロジェクトの目的
@@ -61,16 +60,16 @@ Look at you now. **Time to shine!**　　
 ## ユーザビリティ
 * 直感的で使いやすいユーザーインターフェース  
 ## 対応ブラウザ
-* Google Chrome　　
+* ``Google Chrome``　　
 
 # 仕様概要
 ## システムアーキテクチャ
 ### コンポーネントと技術スタック
-* フロントエンド: Javascript, Bootstrap  
-* バックエンド: Django, Django REST  
-* データベース: PostreSQL  
-* ブロックチェーン: Solidity, Ethereumテストチェーン  
-* ログ管理: ELKスタック
+* フロントエンド: ``Javascript``, ``Bootstrap``  
+* バックエンド: ``Django, Django REST``  
+* データベース: ``PostreSQL``  
+* ブロックチェーン: ``Solidity``, ``Ethereumテストチェーン``  
+* ログ管理: ``ELKスタック``
 ### コンポーネントの役割
 * フロントエンド: ユーザーインターフェースを提供  
 * バックエンド: ビジネスロジックを処理、  
